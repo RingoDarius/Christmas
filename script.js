@@ -15,6 +15,7 @@ function getCode() {
     document.getElementById("code").innerHTML = "";
     document.getElementById("numbers").className = "hide";
     document.getElementById("message").className = "correct";
+    document.getElementById("instructions").className = "hide";
     document.getElementById("message").innerHTML = "Four creatures hang but never take flight,<br>Each captured in color, <br> each framed just right.Their artists were young when they came to be,<br>Find where these winged wonders wait patiently.";
   }
   else {
