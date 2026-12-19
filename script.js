@@ -9,9 +9,9 @@ function clearText() {
   document.getElementById("message").innerHTML = "&nbsp";
 }
 function getCode() {
-  var num = document.getElementById("code").innerHTML;
+  var num = document.getElementById("code").innerHTML.trim();
 
-  if (num == "&nbsp;8654") {
+  if (num == "333325532311") {
     document.getElementById("code").innerHTML = "";
     document.getElementById("numbers").className = "hide";
     document.getElementById("message").className = "correct";

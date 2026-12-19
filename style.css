@@ -1,47 +1,78 @@
 
-body{
+body {
   margin: 0;
   padding: 3rem;
-
-
-  font-family: arial;
+  font-family: Arial;
   color: white;
   background-color: #001D3F;
-   background-image: url(christmasbk.jpg);
- background-size: 100%;
-   background-repeat: no-repeat;
-  
+  background-image: url(christmasbk.jpg);
+  background-size: auto 100vh;
+  background-position: center top;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  box-sizing: border-box;
 }
 
-img{
+img {
   max-width: 80%;
 }
 
-#numbers{
-  background-color: white;
-  
-}
-button{
-  font-size: 55px;
-  width:100%;
+#keypad {
+  width: 450px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
-#code{
+#numbers {
+  background-color: white;
+  width: 100%;
+  table-layout: fixed;
+}
+
+button {
+  font-size: 55px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#code {
   background-color: #fff;
   color: #000;
 }
 
-.hide{
+.hide {
   visibility: hidden;
 }
 
-.incorrect{
+.incorrect {
   color: red;
   font-style: italic;
 }
+
 .correct {
   font-style: normal;
   color: white;
 }
+/* Mobile devices */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 1rem;
+    background-size: auto 100vh;
+    background-position: center top;
+  }
 
+  h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
 
+  #keypad {
+    width: 100%;
+  }
+
+  button {
+    font-size: 40px;
+    padding: 8px;
+  }
+}
