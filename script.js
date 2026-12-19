@@ -11,11 +11,11 @@ function clearText() {
 function getCode() {
   var num = document.getElementById("code").innerHTML.trim();
 
-  if (num == "333325532311") {
+  if (num == "&nbsp;333325532311") {
     document.getElementById("code").innerHTML = "";
     document.getElementById("numbers").className = "hide";
     document.getElementById("message").className = "correct";
-    document.getElementById("message").innerHTML = "<br><br><br><br><img src = 'IMG_20251224_224212.jpg' alt = 'key'>";
+    document.getElementById("message").innerHTML = "Four creatures hang but never take flight,<br>Each captured in color, <br> each framed just right.Their artists were young when they came to be,<br>Find where these winged wonders wait patiently.";
   }
   else {
     document.getElementById("code").innerHTML = "&nbsp;";
