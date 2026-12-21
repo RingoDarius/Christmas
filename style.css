@@ -1,18 +1,24 @@
 
 body {
   margin: 0;
-  padding: 3rem;
+  padding: 0;
   font-family: Arial;
   color: white;
-  background-color: #001D3F;
+  background-color: #000000;
+
+
+  box-sizing: border-box;
+}
+main{
+  padding: 3rem;
+  max-width: 700px;
+  margin: 0 auto;
   background-image: url(christmasbk.jpg);
   background-size: auto 100vh;
   background-position: center top;
   background-repeat: no-repeat;
   min-height: 100vh;
-  box-sizing: border-box;
 }
-
 img {
   max-width: 80%;
 }
@@ -39,6 +45,7 @@ button {
 #code {
   background-color: #fff;
   color: #000;
+  font-size: 1.5rem;
 }
 
 .hide {
@@ -56,7 +63,7 @@ button {
 }
 /* Mobile devices */
 @media screen and (max-width: 600px) {
-  body {
+  main {
     padding: 1rem;
     background-size: auto 100vh;
     background-position: center top;
