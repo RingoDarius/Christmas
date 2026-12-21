@@ -22,7 +22,9 @@ main{
 img {
   max-width: 80%;
 }
-
+h1{
+  text-align: center;
+}
 #keypad {
   width: 450px;
   max-width: 100%;
@@ -64,11 +66,11 @@ button {
 
 
 #morsePlayer {
-    display: none;
+    display: none !important;
 }
 
 #morsePlayer.show {
-    display: block;
+    display: block !important;
 }
 
 
