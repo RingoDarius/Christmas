@@ -14,13 +14,17 @@ function getCode() {
   if (num == "&nbsp;333325532311") {
     document.getElementById("code").innerHTML = "";
     document.getElementById("numbers").className = "hide";
-    document.getElementById("message").className = "correct";
+  
     document.getElementById("instructions").className = "hide";
-    document.getElementById("message").innerHTML = "Four creatures hang but never take flight,<br>Each captured in color, <br> each framed just right.Their artists were young when they came to be,<br>Find where these winged wonders wait patiently.";
+    document.getElementById("message").innerHTML = "";
+
+document.getElementById("morsePlayer").className = "show";
+document.getElementById("morsePlayer").play();
+
   }
   else {
     document.getElementById("code").innerHTML = "&nbsp;";
-    document.getElementById("message").className = "incorrect";
+   
     document.getElementById("message").innerHTML = "Incorrect Code Try again later";
   }
 }
