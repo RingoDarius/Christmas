@@ -16,7 +16,7 @@ function getCode() {
     document.getElementById("numbers").className = "hide";
   
     document.getElementById("instructions").className = "hide";
-    document.getElementById("message").innerHTML = "";
+    document.getElementById("message").innerHTML = "<p>Not every message needs to be read.<br>Some are heard instead.<br>Pay attention to the pauses and the pace<br>A hidden message is waiting in this place.</p>";
 
 document.getElementById("morsePlayer").className = "show";
 document.getElementById("morsePlayer").play();
@@ -28,3 +28,5 @@ document.getElementById("morsePlayer").play();
     document.getElementById("message").innerHTML = "Incorrect Code Try again later";
   }
 }
+
+
